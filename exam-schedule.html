@@ -1,0 +1,326 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <title>مواعيد الامتحانات ونتائجها | جامعة العريش</title>
+
+  <link rel="stylesheet" href="exam-schedule.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- Header -->
+  
+<header class="site-header">
+    <div class="header-inner">
+
+        <!-- Logo and University -->
+        <div class="university-brand">
+            <i class="fa-solid fa-graduation-cap"></i>
+
+            <div class="university-name">
+                <h2>جامعة العريش</h2>
+                <span>Arish University</span>
+            </div>
+
+            <div class="brand-divider"></div>
+
+            <div class="faculty-name">
+                <h2>كلية حاسبات ومعلومات</h2>
+                <span>Faculty of Computers and Information</span>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <nav class="main-nav">
+            <a href="index.html">الرئيسية</a>
+            <a href="index.html">عن الكلية</a>
+            <a href="index.html">الأقسام</a>
+            <a href="website-services.html">خدمات الموقع</a>
+            <a href="index.html">تواصل معنا</a>
+        </nav>
+
+        <!-- Languages -->
+        <div class="language-switch">
+            <button class="lang-btn">🌐 العربية</button>
+            <button class="lang-btn">🌐 English</button>
+        </div>
+
+    </div>
+</header>
+
+
+  <main class="page-container">
+
+    <!-- Page Title -->
+    <section class="page-intro">
+      <h1>مواعيد الامتحانات ونتائجها</h1>
+      <h2>Exam Schedule &amp; Results</h2>
+      <p>كل ما تحتاجه لمعرفة مواعيد الامتحانات ونتائجها بكل سهولة</p>
+      <i class="fa-solid fa-clipboard-list intro-icon"></i>
+    </section>
+
+    <!-- Main Content -->
+    <section class="content-grid">
+
+      <!-- Left Side -->
+      <aside class="side-panel left-panel">
+
+        <article class="info-card">
+          <i class="fa-regular fa-calendar-days"></i>
+          <h3>يتم إعلان مواعيد الامتحانات قبلها بوقت كافٍ.</h3>
+          <p>Exam schedules are announced in advance.</p>
+        </article>
+
+        <article class="info-card">
+          <i class="fa-solid fa-bell"></i>
+          <h3>يمكنك الاستعلام عن النتائج من خلال هذا الموقع.</h3>
+          <p>You can check your results through this website.</p>
+        </article>
+
+        <article class="info-card">
+          <i class="fa-solid fa-headset"></i>
+          <h3>لأي استفسارات، يُرجى التواصل مع الدعم الفني.</h3>
+          <p>For any inquiries, please contact technical support.</p>
+        </article>
+
+      </aside>
+
+      <!-- Center -->
+      <section class="main-panel">
+
+        <div class="tabs">
+
+          <button class="tab-button active" id="resultsTab" type="button">
+            <span>نتائج الامتحانات</span>
+            <i class="fa-solid fa-trophy"></i>
+            <small>Exam Results</small>
+          </button>
+
+          <button class="tab-button" id="scheduleTab" type="button">
+            <span>مواعيد الامتحانات</span>
+            <i class="fa-regular fa-calendar-days"></i>
+            <small>Exam Schedule</small>
+          </button>
+
+        </div>
+
+        <!-- Results Form -->
+        <div class="search-panel" id="resultsPanel">
+
+          <div class="filter-row">
+
+            <label>
+              الفصل الدراسي:
+              <select id="semester">
+                <option value="first">الفصل الدراسي الأول</option>
+                <option value="second">الفصل الدراسي الثاني</option>
+                <option value="summer">الفصل الصيفي</option>
+              </select>
+            </label>
+
+            <label>
+              الفرقة:
+              <select id="classYear">
+                <option>الفرقة الأولى</option>
+                <option>الفرقة الثانية</option>
+                <option>الفرقة الثالثة</option>
+                <option>الفرقة الرابعة</option>
+              </select>
+            </label>
+
+          </div>
+
+          <label class="student-label" for="studentId">
+            الرقم الجامعي:
+          </label>
+
+          <div class="search-row">
+
+            <input
+              id="studentId"
+              type="text"
+              inputmode="numeric"
+              placeholder="أدخل الرقم الجامعي"
+            >
+
+            <button id="openStudentResult" type="button" class="search-button">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              بحث
+            </button>
+
+          </div>
+
+          <p class="form-note" id="searchMessage">
+            أدخل الرقم الجامعي للاستعلام عن النتيجة.
+          </p>
+
+        </div>
+
+        <!-- Schedule Panel -->
+        <div class="schedule-panel hidden" id="schedulePanel">
+
+          <div class="filter-row">
+
+            <label>
+              الفصل الدراسي:
+              <select id="scheduleSemester">
+                <option>الفصل الدراسي الأول</option>
+                <option>الفصل الدراسي الثاني</option>
+              </select>
+            </label>
+
+            <label>
+              الفرقة:
+              <select id="scheduleYear">
+                <option>الفرقة الأولى</option>
+                <option>الفرقة الثانية</option>
+                <option>الفرقة الثالثة</option>
+                <option>الفرقة الرابعة</option>
+              </select>
+            </label>
+
+          </div>
+
+          <div class="empty-schedule">
+            <i class="fa-regular fa-calendar-check"></i>
+            <h3>مواعيد الامتحانات</h3>
+            <p>
+              سيتم عرض جدول الامتحانات هنا فور اعتماده وإعلانه من الكلية.
+            </p>
+          </div>
+
+        </div>
+
+        <div class="result-placeholder" id="resultPlaceholder">
+          <p>أدخل الرقم الجامعي ثم اضغط على زر البحث لعرض النتيجة.</p>
+        </div>
+
+      </section>
+
+      <!-- Right Side -->
+      <aside class="side-panel right-panel">
+
+        <div class="instructions">
+
+          <h2>تعليمات الاستخدام</h2>
+
+          <span class="english-subtitle">
+            <i class="fa-solid fa-lightbulb"></i>
+            Instructions
+          </span>
+
+          <div class="instruction-item">
+            <b>1</b>
+            <p>اختر نوع الخدمة المطلوبة (مواعيد الامتحانات أو النتائج).</p>
+          </div>
+
+          <div class="instruction-item">
+            <b>2</b>
+            <p>حدد الفصل الدراسي والفرقة.</p>
+          </div>
+
+          <div class="instruction-item">
+            <b>3</b>
+            <p>أدخل الرقم الجامعي واضغط على زر البحث لعرض التفاصيل.</p>
+          </div>
+
+        </div>
+
+        <div class="large-cap">
+          <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+
+      </aside>
+
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+
+    <span>جميع الحقوق محفوظة © جامعة العريش</span>
+
+    <strong>جامعة العريش - كلية الحاسبات والمعلومات</strong>
+
+    <span class="social-icons">
+      <i class="fa-brands fa-linkedin"></i>
+      <i class="fa-brands fa-youtube"></i>
+      <i class="fa-brands fa-facebook"></i>
+    </span>
+
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+
+    const resultsTab = document.getElementById('resultsTab');
+    const scheduleTab = document.getElementById('scheduleTab');
+
+    const resultsPanel = document.getElementById('resultsPanel');
+    const schedulePanel = document.getElementById('schedulePanel');
+
+    const resultPlaceholder = document.getElementById('resultPlaceholder');
+
+    function showTab(tab) {
+
+      const isResults = tab === 'results';
+
+      resultsTab.classList.toggle('active', isResults);
+      scheduleTab.classList.toggle('active', !isResults);
+
+      resultsPanel.classList.toggle('hidden', !isResults);
+      resultPlaceholder.classList.toggle('hidden', !isResults);
+      schedulePanel.classList.toggle('hidden', isResults);
+
+    }
+
+    resultsTab.addEventListener('click', function() {
+      showTab('results');
+    });
+
+    scheduleTab.addEventListener('click', function() {
+      showTab('schedule');
+    });
+
+    document.getElementById('openStudentResult').addEventListener('click', function() {
+
+      const studentId = document.getElementById('studentId').value.trim();
+      const message = document.getElementById('searchMessage');
+
+      if (!studentId) {
+        message.textContent = 'من فضلك أدخل الرقم الجامعي أولاً.';
+        message.classList.add('error');
+        return;
+      }
+
+      window.location.href =
+        'exam-results.html?studentId=' + encodeURIComponent(studentId);
+
+    });
+
+    document.getElementById('studentId').addEventListener('keydown', function(event) {
+
+      if (event.key === 'Enter') {
+        document.getElementById('openStudentResult').click();
+      }
+
+    });
+
+  </script>
+
+</body>
+</html>

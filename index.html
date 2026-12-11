@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>البوابة الإلكترونية - جامعة العريش</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <div class="languages">
+        <button onclick="setLanguage('en')">English 🌐</button>
+        <button onclick="setLanguage('ar')">العربية 🌐</button>
+    </div>
+
+    <nav>
+        <a href="#">Home <i class="fa fa-home"></i></a>
+        <a href="#">About the College ⌄</a>
+        <a href="#">Services ⌄</a>
+        <a href="#">Contact Us ✉</a>
+    </nav>
+
+    <div class="university">
+        <div>
+            <h3>كلية حاسبات ومعلومات</h3>
+            <p>Faculty of Computers and Information</p>
+        </div>
+
+        <div class="line"></div>
+
+        <div>
+            <h3>جامعة العريش</h3>
+            <p>Arish University</p>
+        </div>
+
+        <i class="fa fa-graduation-cap logo"></i>
+    </div>
+
+</header>
+<section class="hero">
+    <div class="background"></div>
+
+    <div class="intro">
+        <h1>
+            البوابة الإلكترونية
+        </h1>
+
+        <h2>لكلية حاسبات ومعلومات</h2>
+
+        <h3>خدمات أكاديمية متكاملة .. في مكان واحد</h3>
+
+        <div class="curve"></div>
+
+        <h1 class="english-title">Electronic Services Portal</h1>
+
+        <h3>Faculty of Computers and Information</h3>
+
+        <p>All Your Academic Services in One Place</p>
+    </div>
+
+    <div class="login-card">
+
+        <div class="user-icon">
+            <i class="fa fa-users"></i>
+        </div>
+
+        <h2>تسجيل الدخول</h2>
+        <h2>Login</h2>
+
+        <p>ادخل بياناتك للوصول إلى خدماتك</p>
+        <p>Enter your credentials to access your services</p>
+
+        <form id="loginForm">
+
+            <div class="input-box">
+                <input type="text" placeholder="اسم المستخدم / Username" required>
+                <i class="fa fa-user"></i>
+            </div>
+
+            <div class="input-box">
+                <input type="password" id="password" placeholder="كلمة المرور / Password" required>
+                <i class="fa fa-lock"></i>
+                <i class="fa fa-eye eye" onclick="togglePassword()"></i>
+            </div>
+
+            <button type="submit" class="login-btn">
+                دخول <i class="fa fa-sign-in-alt"></i>
+                <br>
+                Login
+            </button>
+
+        </form>
+
+        <div class="or">
+            <span></span>
+            أو Or
+            <span></span>
+        </div>
+        <div class="account-links">
+            <a href="#">إنشاء حساب جديد<br> Create New Account</a>
+            <a href="#">نسيت كلمة المرور؟<br> Forgot Password?</a>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="services">
+
+   
+<section class="services">
+
+    <!-- Technical Support -->
+    <a href="#" onclick="return false;" class="service-card">
+        <i class="fa fa-headset"></i>
+
+        <div>
+            <h3>الدعم الفني</h3>
+            <p>Technical Support</p>
+        </div>
+
+        <i class="fa fa-arrow-circle-left arrow"></i>
+    </a>
+
+
+    <!-- My Account Management -->
+    <a href="#" onclick="return false;" class="service-card">
+        <i class="fa fa-user-gear"></i>
+
+        <div>
+            <h3>إدارة الحساب الشخصي</h3>
+            <p>My Account Management</p>
+        </div>
+
+        <i class="fa fa-arrow-circle-left arrow"></i>
+    </a>
+
+
+    <!-- Website Services -->
+    <a href="website-services.html" class="service-card">
+        <i class="fa fa-globe"></i>
+
+        <div>
+            <h3>خدمات الموقع</h3>
+            <p>Website Services</p>
+        </div>
+
+        <i class="fa fa-arrow-circle-left arrow"></i>
+    </a>
+
+</section>
+
+</section>
+
+<!-- ===== Dean Welcome Banner ===== -->
+
+<section class="dean-banner">
+    <img src="welcome-banner.jpg" alt="Arish University">
+</section>
+
+<!-- ===== Dean Welcome Message ===== -->
+
+<section class="dean-welcome">
+
+    <div class="dean-profile">
+        <img src="dean-photo.jpg" alt="Dean of the Faculty">
+    </div>
+
+    <div class="dean-message">
+
+        <h3>
+            أبنائي وبناتي الطلاب، أعضاء هيئة التدريس،
+            وزوار موقع الكلية الكرام ..
+        </h3>
+
+        <p dir="rtl">
+            أرحب بكم في بوابة كلية الحاسبات والمعلومات
+            بجامعة العريش، والتي تجمع بين الخدمات الأكاديمية
+            والخدمات الطلابية والإعلانات والجداول الدراسية
+            ونتائج الطلاب وخدمات الحساب الشخصي والتواصل مع الكلية.
+        </p>
+
+        <p dir="rtl">
+            ونحن في كلية الحاسبات والمعلومات نؤمن بأهمية
+            التعليم الجامعي عالي الجودة، والبحث العلمي،
+            والابتكار وإعداد خريجين متميزين قادرين على مواكبة
+            متطلبات سوق العمل الرقمي.
+        </p>
+
+        <div class="dean-divider">
+            🎓
+        </div>
+
+        <h3 dir="ltr">
+            Dear Students, Faculty Members and Esteemed Visitors,
+        </h3>
+
+        <p dir="ltr">
+            Welcome to the Faculty of Computers and Information
+            at Arish University, which brings together academic
+            and student services, announcements, schedules,
+            results, personal account services, and communication
+            with the faculty.
+        </p>
+
+        <p dir="ltr">
+            At our faculty, we are committed to providing
+            high-quality education, supporting scientific
+            research and innovation, and preparing distinguished
+            graduates to meet the requirements of the digital
+            labor market.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ===== About This Website ===== -->
+
+<section class="website-about">
+
+    <div class="website-image">
+        <img src="about-laptop.jpg" alt="Website Services">
+    </div>
+
+    <div class="website-description">
+
+        <h2>
+            عن الموقع | About This Website
+        </h2>
+
+        <p dir="rtl">
+            بوابة الكلية هي البوابة الرقمية التي تتيح للطلاب
+            وأعضاء هيئة التدريس الوصول إلى معلومات الكلية،
+            والخدمات الأكاديمية، والإعلانات والدعم الفني في مكان واحد.
+        </p>
+
+        <p dir="ltr">
+            The college portal is the digital gateway for
+            students, faculty and administrators to access
+            college information, academic services,
+            announcements and support in one place.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ===== Academic Departments ===== -->
+
+<section class="academic-departments">
+
+    <div class="academic-title">
+        <span></span>
+        <h2>الأقسام العلمية | Academic Departments</h2>
+        <span></span>
+    </div>
+
+    <div class="academic-cards">
+
+        <a href="#" class="academic-card">
+            <i class="fa-solid fa-code"></i>
+            <div>
+                <h3>قسم تكنولوجيا المعلومات</h3>
+                <p>Information Technology (IT)</p>
+            </div>
+        </a>
+
+        <a href="#" class="academic-card">
+            <i class="fa-solid fa-database"></i>
+            <div>
+                <h3>قسم نظم المعلومات</h3>
+                <p>Information Systems</p>
+            </div>
+        </a>
+
+        <a href="#" class="academic-card">
+            <i class="fa-solid fa-desktop"></i>
+            <div>
+                <h3>قسم علوم الحاسب</h3>
+                <p>Computer Science</p>
+            </div>
+        </a>
+
+    </div>
+
+    <div class="academic-note">
+        <i class="fa-solid fa-circle-info"></i>
+
+        <p>
+            ملاحظة: المستويان الدراسيان الأول والثاني يشتركان
+            في الدراسة العامة قبل التخصص.
+            <br>
+            Note: The first and second academic levels share
+            common study before specialization.
+        </p>
+    </div>
+
+</section>
+<footer>
+
+    <div class="social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+    <div class="footer-text">
+        <h3>جامعة العريش - كلية حاسبات ومعلومات</h3>
+        <p>Arish University - Faculty of Computers and Information</p>
+    </div>
+
+    <div class="rights">
+        جميع الحقوق محفوظة © جامعة العريش
+        <p>All Rights Reserved © Arish University</p>
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

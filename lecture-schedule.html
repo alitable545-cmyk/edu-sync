@@ -1,0 +1,355 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مواعيد المحاضرات | جامعة العريش</title>
+
+    <link rel="stylesheet" href="lecture-schedule.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+
+    <div class="language">
+        <button>English <i class="fa-solid fa-globe"></i></button>
+        <button>العربية <i class="fa-solid fa-globe"></i></button>
+    </div>
+
+    <nav>
+        <a href="index.html">Home <i class="fa-solid fa-house"></i></a>
+        <a href="#">About the Faculty <i class="fa-solid fa-chevron-down"></i></a>
+        <a href="#">Departments <i class="fa-solid fa-chevron-down"></i></a>
+        <a href="#">Services <i class="fa-solid fa-chevron-down"></i></a>
+        <a href="#">Contact Us <i class="fa-solid fa-envelope"></i></a>
+    </nav>
+
+    <div class="logos">
+        <div class="college-logo">
+            <strong>كلية حاسبات ومعلومات</strong>
+            <small>Faculty of Computers and Information</small>
+        </div>
+
+        <div class="university-logo">
+            <strong>جامعة العريش</strong>
+            <small>Arish University</small>
+            <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+    </div>
+
+</header>
+
+
+<!-- Banner -->
+<section class="banner">
+
+    <div class="banner-image"></div>
+
+    <div class="banner-content">
+        <h1>مواعيد المحاضرات</h1>
+        <h2>Lecture Schedule</h2>
+        <p>جدول المحاضرات الخاص بك بكل سهولة</p>
+    </div>
+
+    <div class="banner-icon">
+        <i class="fa-regular fa-calendar-days"></i>
+        <i class="fa-regular fa-clock"></i>
+    </div>
+
+</section>
+
+
+<!-- Statistics -->
+<section class="statistics">
+
+    <div class="stat-card">
+        <i class="fa-solid fa-users"></i>
+        <div>
+            <h3>عدد الطلاب</h3>
+            <strong>1,240</strong>
+        </div>
+    </div>
+
+    <div class="stat-card">
+        <i class="fa-solid fa-book-open"></i>
+        <div>
+            <h3>عدد المواد</h3>
+            <strong>6</strong>
+        </div>
+    </div>
+
+    <div class="stat-card">
+        <i class="fa-regular fa-calendar-check"></i>
+        <div>
+            <h3>المحاضرات هذا الأسبوع</h3>
+            <strong>12</strong>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- Main Content -->
+<main class="schedule-container">
+
+    <!-- Upcoming Lectures -->
+    <section class="upcoming">
+
+        <div class="section-title">
+            <h2>مواعيد المحاضرات القادمة</h2>
+            <i class="fa-regular fa-calendar-days"></i>
+        </div>
+
+        <div class="upcoming-item">
+            <div class="date-box">
+                <b>الاثنين</b>
+                <strong>8</strong>
+                <span>Dec</span>
+            </div>
+
+            <div class="lecture-info">
+                <h3>Data Structures</h3>
+                <p>المبنى: القاعة 101</p>
+                <small><i class="fa-regular fa-clock"></i> 10:00 AM</small>
+            </div>
+
+            <span class="status available">منظورة</span>
+        </div>
+
+        <div class="upcoming-item">
+            <div class="date-box">
+                <b>الثلاثاء</b>
+                <strong>9</strong>
+                <span>Dec</span>
+            </div>
+
+            <div class="lecture-info">
+                <h3>Operating Systems</h3>
+                <p>المبنى: القاعة 202</p>
+                <small><i class="fa-regular fa-clock"></i> 11:00 AM</small>
+            </div>
+
+            <span class="status available">منظورة</span>
+        </div>
+
+        <div class="upcoming-item">
+            <div class="date-box">
+                <b>الخميس</b>
+                <strong>11</strong>
+                <span>Dec</span>
+            </div>
+
+            <div class="lecture-info">
+                <h3>Database Systems</h3>
+                <p>المبنى: القاعة 101</p>
+                <small><i class="fa-regular fa-clock"></i> 02:00 PM</small>
+            </div>
+
+            <span class="status postponed">مجدولة</span>
+        </div>
+
+        <a href="#weekly-table" class="show-all">
+            عرض جميع المحاضرات <i class="fa-solid fa-angle-left"></i>
+        </a>
+
+    </section>
+
+
+    <!-- Weekly Table -->
+    <section class="weekly" id="weekly-table">
+
+        <div class="section-title weekly-title">
+
+            <h2>الجدول الأسبوعي</h2>
+
+            <div class="week-controls">
+                <button id="prevWeek"><i class="fa-solid fa-chevron-right"></i></button>
+                <button id="nextWeek"><i class="fa-solid fa-chevron-left"></i></button>
+
+                <span id="weekName">الأسبوع الحالي</span>
+                <i class="fa-regular fa-calendar-days"></i>
+            </div>
+
+        </div>
+
+        <div class="table-wrapper">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>اليوم</th>
+                        <th>المادة</th>
+                        <th>الفرقة / الشعبة</th>
+                        <th>الوقت</th>
+                        <th>القاعة</th>
+                        <th>الحالة</th>
+                        <th>الإجراءات</th>
+                    </tr>
+                </thead>
+
+                <tbody id="lectureTable">
+
+                    <tr>
+                        <td>السبت 6 Dec</td>
+                        <td>Data Structures</td>
+                        <td>الفرقة A - الشعبة A</td>
+                        <td>09:00 AM</td>
+                        <td>101</td>
+                        <td><span class="status available">منظورة</span></td>
+                        <td class="actions">
+                            <button class="edit-btn"><i class="fa-solid fa-pen"></i></button>
+                            <button class="delete-btn"><i class="fa-solid fa-trash"></i></button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>الأحد 7 Dec</td>
+                        <td>Operating Systems</td>
+                        <td>الفرقة B - الشعبة B</td>
+                        <td>11:00 AM</td>
+                        <td>202</td>
+                        <td><span class="status modified">معدلة</span></td>
+                        <td class="actions">
+                            <button class="edit-btn"><i class="fa-solid fa-pen"></i></button>
+                            <button class="delete-btn"><i class="fa-solid fa-trash"></i></button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>الاثنين 8 Dec</td>
+                        <td>Database Systems</td>
+                        <td>الفرقة A - الشعبة A</td>
+                        <td>01:00 PM</td>
+                        <td>101</td>
+                        <td><span class="status available">منظورة</span></td>
+                        <td class="actions">
+                            <button class="edit-btn"><i class="fa-solid fa-pen"></i></button>
+                            <button class="delete-btn"><i class="fa-solid fa-trash"></i></button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>الثلاثاء 9 Dec</td>
+                        <td>Computer Networks</td>
+                        <td>الفرقة B - الشعبة B</td>
+                        <td>03:00 PM</td>
+                        <td>203</td>
+                        <td><span class="status postponed">مجدولة</span></td>
+                        <td class="actions">
+                            <button class="edit-btn"><i class="fa-solid fa-pen"></i></button>
+                            <button class="delete-btn"><i class="fa-solid fa-trash"></i></button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>الأربعاء 10 Dec</td>
+                        <td>Software Engineering</td>
+                        <td>الفرقة A - الشعبة A</td>
+                        <td>10:00 AM</td>
+                        <td>102</td>
+                        <td><span class="status available">منظورة</span></td>
+                        <td class="actions">
+                            <button class="edit-btn"><i class="fa-solid fa-pen"></i></button>
+                            <button class="delete-btn"><i class="fa-solid fa-trash"></i></button>
+                        </td>
+                    </tr>
+
+                </tbody>
+            </table>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- Bottom Section -->
+<section class="bottom-section">
+
+    <div class="notice">
+        <i class="fa-solid fa-circle-exclamation"></i>
+        <div>
+            <strong>تنبيه مهم</strong>
+            <p>يرجى الالتزام بمواعيد المحاضرات المحددة للطلاب.</p>
+        </div>
+    </div>
+
+    <button class="add-btn" id="addLecture">
+        إضافة محاضرة جديدة
+        <i class="fa-solid fa-circle-plus"></i>
+    </button>
+
+    <div class="legend">
+        <span><i class="dot green"></i> منظورة</span>
+        <span><i class="dot blue"></i> معدلة</span>
+        <span><i class="dot gray"></i> مجدولة</span>
+        <span><i class="dot red"></i> ملغاة</span>
+    </div>
+
+</section>
+
+
+<!-- Add Lecture Modal -->
+<div class="modal" id="lectureModal">
+
+    <div class="modal-content">
+
+        <button class="close-modal" id="closeModal">&times;</button>
+
+        <h2>إضافة محاضرة جديدة</h2>
+
+        <form id="lectureForm">
+
+            <input type="text" id="subject" placeholder="اسم المادة" required>
+
+            <input type="text" id="day" placeholder="اليوم والتاريخ" required>
+
+            <input type="text" id="division" placeholder="الفرقة / الشعبة" required>
+
+            <input type="time" id="time" required>
+
+            <input type="text" id="room" placeholder="رقم القاعة" required>
+
+            <button type="submit">حفظ المحاضرة</button>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<!-- Footer -->
+<footer class="footer">
+
+    <div class="social">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-youtube"></i>
+        <i class="fa-brands fa-linkedin"></i>
+    </div>
+
+    <div class="footer-text">
+        <h3>جامعة العريش - كلية حاسبات ومعلومات</h3>
+        <p>Arish University - Faculty of Computers and Information</p>
+    </div>
+
+    <div class="copyright">
+        <p>جميع الحقوق محفوظة © جامعة العريش</p>
+        <small>All Rights Reserved © Arish University</small>
+    </div>
+
+</footer>
+
+<script src="lecture-schedule.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,675 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f6ff;
+    color: #092866;
+}
+
+/* Navbar */
+.navbar {
+    min-height: 85px;
+    background: white;
+    border: 1px solid #cbdcff;
+    border-top: 3px solid #45c8c0;
+    border-bottom: 3px solid #f7c342;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 10px 20px;
+}
+
+.languages {
+    display: flex;
+    gap: 10px;
+}
+
+.languages button {
+    border: 1px solid #c9dcff;
+    background: #eaf2ff;
+    color: #092866;
+    border-radius: 30px;
+    padding: 12px 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.languages button:first-child {
+    background: #092866;
+    color: white;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.navbar nav a {
+    color: #092866;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.university {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+}
+
+.university h3 {
+    font-size: 17px;
+}
+
+.university p {
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+.university-name {
+    border-right: 2px solid #092866;
+    padding-right: 15px;
+}
+
+.logo {
+    font-size: 45px;
+    color: #e6a51b;
+}
+
+/* Banner */
+.attendance-banner {
+    min-height: 235px;
+    background: linear-gradient(110deg, #b9dcff, #ffffff 48%, #1673d4);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 25px;
+    border-bottom: 3px solid #b8d9ff;
+    overflow: hidden;
+}
+
+.banner-building {
+    width: 25%;
+    text-align: center;
+    color: #123e86;
+}
+
+.banner-building i {
+    font-size: 100px;
+}
+
+.banner-building h3 {
+    font-size: 17px;
+}
+
+.banner-title {
+    text-align: center;
+    flex: 1;
+}
+
+.banner-title h1 {
+    font-size: 43px;
+    font-weight: bold;
+}
+
+.banner-title h2 {
+    font-size: 34px;
+    margin-top: 3px;
+}
+
+.yellow-line {
+    width: 55%;
+    height: 4px;
+    background: #f6bb2c;
+    margin: 12px auto;
+    border-radius: 50%;
+}
+
+.banner-title h3 {
+    font-size: 23px;
+}
+
+.banner-title p {
+    font-size: 20px;
+    margin-top: 5px;
+}
+
+.banner-qr {
+    width: 25%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    color: white;
+}
+
+.banner-qr .fa-qrcode {
+    font-size: 80px;
+}
+
+.banner-qr .fa-mobile-screen-button {
+    font-size: 95px;
+}
+
+/* Main Content */
+.attendance-content {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr 1fr;
+    gap: 25px;
+    padding: 20px 30px;
+    direction: ltr;
+    align-items: stretch;
+}
+
+.panel {
+    direction: rtl;
+    background: rgba(255,255,255,0.92);
+    border: 2px solid #b8d3ff;
+    border-radius: 25px;
+    box-shadow: 0 5px 12px rgba(0,35,100,0.12);
+    overflow: hidden;
+    min-width: 0;
+}
+
+.panel-heading {
+    background: #06235f;
+    color: white;
+    min-height: 78px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+}
+
+.panel-heading h2 {
+    font-size: 22px;
+}
+
+.panel-heading p {
+    font-size: 18px;
+    margin-top: 5px;
+}
+
+.panel-heading > i {
+    font-size: 40px;
+}
+
+/* Instructions */
+.steps {
+    padding: 12px 18px;
+}
+
+.step {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 112px;
+    border-bottom: 1px solid #e2ebfa;
+    padding: 12px 0;
+}
+
+.step:last-child {
+    border-bottom: none;
+}
+
+.step-text {
+    flex: 1;
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.step-text p {
+    direction: ltr;
+    margin-top: 4px;
+}
+
+.step-icon {
+    font-size: 34px;
+    color: #123b82;
+    background: #e4efff;
+    border-radius: 50%;
+    width: 68px;
+    height: 68px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.number {
+    position: absolute;
+    top: 10px;
+    right: 0;
+    transform: translateX(-5px);
+    background: #082967;
+    color: white;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+/* QR Scanner */
+.scanner {
+    text-align: center;
+}
+
+.scanner .panel-heading {
+    gap: 10px;
+}
+
+.scanner-area {
+    min-height: 260px;
+    margin: 20px auto;
+    width: 85%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle, #ffffff, #edf5ff);
+    border-radius: 50%;
+    padding: 15px;
+}
+
+#reader {
+    width: 100%;
+    max-width: 320px;
+    border: none !important;
+}
+
+#reader video {
+    border-radius: 15px;
+}
+
+#reader__dashboard_section_csr button {
+    background: #082967 !important;
+    color: white !important;
+    border: none !important;
+    padding: 8px 15px !important;
+    border-radius: 10px !important;
+}
+
+#reader__dashboard_section_csr select {
+    max-width: 100%;
+}
+
+.scan-button {
+    background: #e5f0ff;
+    border: 1px solid #a6caff;
+    border-radius: 40px;
+    width: 75%;
+    min-height: 65px;
+    color: #092866;
+    font-size: 19px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 5px auto;
+}
+
+.green-dot {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    background: #16a34a;
+    border-radius: 50%;
+    margin-left: 8px;
+}
+
+.scan-result {
+    padding: 12px;
+    font-size: 14px;
+}
+
+/* Course Information */
+.course-fields {
+    padding: 20px 18px 10px;
+}
+
+.course-fields label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 17px;
+    font-weight: bold;
+}
+
+.course-fields label span {
+    min-width: 105px;
+}
+
+.course-fields label i {
+    font-size: 27px;
+    color: #153d80;
+}
+
+.course-fields input {
+    width: 100%;
+    min-width: 0;
+    height: 44px;
+    border: 1.5px solid #a7caff;
+    border-radius: 14px;
+    outline: none;
+    padding: 8px;
+    color: #092866;
+    font-size: 16px;
+}
+
+.course-fields input:focus {
+    border-color: #37c6c0;
+    box-shadow: 0 0 5px #37c6c0;
+}
+
+.info-note {
+    background: #e3efff;
+    border: 1px solid #b4d1ff;
+    border-radius: 15px;
+    margin: 5px 15px 15px;
+    padding: 15px 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+}
+
+.info-note i {
+    font-size: 28px;
+    color: #1462b9;
+}
+
+.info-note strong {
+    font-size: 14px;
+}
+
+.info-note p {
+    direction: ltr;
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+/* Footer */
+.footer {
+    min-height: 90px;
+    background: #061e58;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    text-align: center;
+    gap: 20px;
+    padding: 20px;
+    border-top: 8px solid #f6c13c;
+}
+
+.social {
+    display: flex;
+    gap: 15px;
+}
+
+.social a {
+    width: 40px;
+    height: 40px;
+    background: white;
+    color: #092866;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.footer-title p,
+.copyright p {
+    margin-top: 5px;
+    font-size: 13px;
+}
+
+/* Responsive */
+@media (max-width: 1000px) {
+    .attendance-content {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .scanner {
+        grid-column: 1 / -1;
+        grid-row: 1;
+    }
+}
+
+@media (max-width: 650px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .navbar nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .attendance-banner {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .banner-building,
+    .banner-qr {
+        display: none;
+    }
+
+    .banner-title h1 {
+        font-size: 30px;
+    }
+
+    .banner-title h2 {
+        font-size: 23px;
+    }
+
+    .attendance-content {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .scanner {
+        grid-column: auto;
+    }
+
+    .footer {
+        flex-direction: column;
+    }
+}
+.qr-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 25px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 15px;
+    width: fit-content;
+    min-width: 220px;
+    min-height: 220px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+#attendanceQr img,
+#attendanceQr canvas {
+    display: block;
+    margin: auto;
+}
+/* تنظيم منطقة QR والكاميرا */
+
+.scanner-area {
+    margin: 0 auto 10px;
+    padding: 0;
+    height: auto;
+    min-height: 0;
+}
+
+/* إخفاء مساحة الكاميرا الفارغة */
+#reader:empty {
+    display: none !important;
+}
+
+/* تنسيق صورة QR */
+.qr-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 15px auto;
+    padding: 12px;
+    background: white;
+    border-radius: 18px;
+    width: fit-content;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+#attendanceQr img,
+#attendanceQr canvas {
+    width: 220px;
+    height: 220px;
+    display: block;
+}
+
+/* زر تشغيل الكاميرا */
+.scan-button {
+    margin: 12px auto;
+}
+/* Hide unnecessary scanner area and button */
+/* QR Code */
+
+/* Reduce scanner panel extra space */
+
+/* إخفاء مربع الكاميرا الفارغ فقط */
+.scanner-area,
+#reader {
+    display: none !important;
+}
+
+/* إخفاء رسالة التعليمات أسفل QR */
+#scanResult {
+    display: none !important;
+}
+
+/* إظهار زر Ready to Scan الأصلي */
+#scanButton {
+    display: flex !important;
+    visibility: visible !important;
+}
+
+/* جعل البطاقات على قد محتواها */
+.attendance-content {
+    align-items: start !important;
+}
+
+.attendance-content .panel {
+    height: fit-content !important;
+    min-height: 0 !important;
+}
+
+/* تقليل المسافات داخل بطاقة QR */
+.panel.scanner {
+    height: fit-content !important;
+    min-height: 0 !important;
+    padding-bottom: 20px !important;
+}
+
+#attendanceQr {
+    margin: 15px auto !important;
+}
+.qr-image:has(#attendanceQr:empty) {
+    display: none !important;
+}
+.scan-button {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 3px;
+    text-align: center;
+}
+
+.scan-status {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.scan-button .green-dot {
+    position: static;
+    flex-shrink: 0;
+}
+
+.scan-button-text {
+    display: block;
+    text-align: center;
+}
+
+/* Fix QR Scan Button */
+.scan-button {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 3px;
+    width: 85%;
+    min-height: 65px;
+    margin: 15px auto;
+    padding: 10px;
+    border-radius: 40px;
+    box-sizing: border-box;
+}
+
+.scan-button-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    line-height: 1.5;
+}
+
+.green-dot {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.scan-button {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    text-align: center;
+    width: 100%;
+    min-height: 70px;
+}
+
+.scan-status {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+}
+
+.scan-button-text {
+    display: block;
+    text-align: center;
+    width: 100%;
+}

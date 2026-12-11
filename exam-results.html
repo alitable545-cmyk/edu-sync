@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>نتائج الامتحانات - جامعة العريش</title>
+
+    <link rel="stylesheet" href="exam-results.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="header-title">
+            <h2>موقع الكلية للامتحانات والنتائج</h2>
+            <p>Exam Schedule & Results</p>
+        </div>
+
+        <span class="cap">🎓</span>
+    </header>
+
+    <main class="container">
+
+        <section class="title-bar">
+            <h2>نتيجة الطالب</h2>
+            <span>Student Results</span>
+        </section>
+
+        <section class="search-box">
+
+            <h3>الاستعلام عن نتيجة الامتحانات</h3>
+
+            <label for="studentId">
+                الرقم الأكاديمي / رقم الجلوس:
+            </label>
+
+            <input
+                type="text"
+                id="studentId"
+                placeholder="أدخل الرقم الجامعي"
+            >
+
+            <button type="button" id="searchBtn">
+                <i class="fas fa-search"></i>
+                بحث
+            </button>
+
+        </section>
+
+        <section id="studentInfo" class="student-info" hidden>
+            <h3>بيانات الطالب</h3>
+            <p>اسم الطالب: <span id="studentName"></span></p>
+            <p>الفرقة الدراسية: <span id="studentClass"></span></p>
+            <p>القسم: <span id="studentDepartment"></span></p>
+        </section>
+
+        <section id="results" class="results" hidden>
+            <h3>درجات المواد الدراسية</h3>
+
+            <table class="subject-table">
+                <thead>
+                    <tr>
+                        <th>المادة</th>
+                        <th>الدرجة</th>
+                        <th>النهاية العظمى</th>
+                        <th>الحالة</th>
+                    </tr>
+                </thead>
+
+                <tbody id="resultsBody">
+                </tbody>
+            </table>
+
+        </section>
+
+        <section id="noResults" class="no-results">
+            <h3>من فضلك أدخل الرقم الجامعي للبحث عن النتيجة</h3>
+        </section>
+
+    </main>
+
+    <footer>
+        <h3>جامعة العريش - كلية حاسبات ومعلومات</h3>
+        <p>جميع الحقوق محفوظة © جامعة العريش</p>
+    </footer>
+
+    <script src="exam-results.js"></script>
+
+</body>
+</html>

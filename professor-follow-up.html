@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>متابعة مع الدكاترة - جامعة العريش</title>
+
+<link rel="stylesheet" href="professor-follow-up.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<header class="pf-navbar">
+    <div class="pf-languages">
+        <button>English 🌐</button>
+        <button>العربية 🌐</button>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html">About the Faculty</a>
+        <a href="index.html">Departments</a>
+        <a href="website-services.html">Services</a>
+        <a href="index.html">Contact Us</a>
+    </nav>
+
+    <div class="pf-logo">
+        <div>
+            <strong>جامعة العريش</strong>
+            <small>Arish University</small>
+        </div>
+        <i class="fas fa-graduation-cap"></i>
+    </div>
+</header>
+
+<!-- Banner -->
+<section class="pf-banner">
+    <div class="pf-banner-text">
+        <h1>متابعة مع الدكاترة</h1>
+        <h2>Follow Up with Professors</h2>
+        <p>بكل سهولة تواصل مع دكاترتك واستفسر عن أمورك الأكاديمية</p>
+    </div>
+    <i class="fas fa-comments pf-banner-icon"></i>
+</section>
+
+<!-- Main Content -->
+<main class="pf-container">
+
+    <!-- Instructions -->
+    <section class="pf-panel pf-instructions">
+
+        <div class="pf-panel-title">
+            <div>
+                <h2>تعليمات الاستخدام</h2>
+                <span>Instructions</span>
+            </div>
+            <i class="fas fa-lightbulb"></i>
+        </div>
+
+        <div class="pf-steps">
+
+            <div class="pf-step">
+                <span class="pf-number">1</span>
+                <div>
+                    <h3>اختر نوع الاستفسار</h3>
+                    <p>Select the inquiry type</p>
+                </div>
+                <i class="fas fa-comment-dots"></i>
+            </div>
+
+            <div class="pf-step">
+                <span class="pf-number">2</span>
+                <div>
+                    <h3>أدخل تفاصيل الاستفسار</h3>
+                    <p>Enter the details</p>
+                </div>
+                <i class="fas fa-edit"></i>
+            </div>
+
+            <div class="pf-step">
+                <span class="pf-number">3</span>
+                <div>
+                    <h3>اضغط على زر إرسال</h3>
+                    <p>Click the Send button</p>
+                </div>
+                <i class="fas fa-paper-plane"></i>
+            </div>
+
+        </div>
+
+        <div class="pf-note">
+            <i class="fas fa-info-circle"></i>
+            <h4>سيتم الرد عليك من قبل الدكتور في أقرب وقت ممكن</h4>
+            <p>You will be contacted by your professor as soon as possible.</p>
+        </div>
+
+    </section>
+
+    <!-- Contact Form -->
+    <section class="pf-panel pf-contact">
+
+        <div class="pf-panel-title">
+            <div>
+                <h2>تواصل مع الدكاترة</h2>
+                <span>Contact Professors</span>
+            </div>
+            <i class="fas fa-comments"></i>
+        </div>
+
+        <form id="professorForm">
+
+            <div class="pf-fields">
+
+                <div class="pf-field">
+                    <label>نوع الاستفسار</label>
+                    <span>Inquiry Type</span>
+                    <select id="inquiryType" required>
+                        <option value="">-- اختر النوع --</option>
+                        <option>استفسار عن المحاضرات</option>
+                        <option>استفسار عن المواد الدراسية</option>
+                        <option>استفسار عن الدرجات</option>
+                        <option>استفسار عن الواجبات</option>
+                        <option>استفسار أكاديمي آخر</option>
+                    </select>
+                </div>
+
+                <div class="pf-field">
+                    <label>اختر الدكتور</label>
+                    <span>Select Professor</span>
+                    <select id="professor" required>
+                        <option value="">-- اختر الدكتور --</option>
+                        <option>د/ أحمد سلمي</option>
+                        <option>د/ محمد</option>
+                        <option>د/ محمود</option>
+                        <option>د/ أحمد</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="pf-message">
+                <label>تفاصيل الاستفسار</label>
+                <span>Your Message</span>
+                <textarea id="message" placeholder="اكتب استفسارك هنا..." required></textarea>
+            </div>
+
+            <button type="submit" class="pf-send">
+                <i class="fas fa-paper-plane"></i>
+                إرسال الاستفسار
+                <small>Send Message</small>
+            </button>
+
+        </form>
+
+        <!-- History -->
+        <div class="pf-history">
+
+            <div class="pf-history-title">
+                <i class="fas fa-clock"></i>
+                <div>
+                    <h3>سجل المتابعة</h3>
+                    <span>Your Follow-Up History</span>
+                </div>
+            </div>
+
+            <div class="pf-table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>التاريخ<br>Date</th>
+                            <th>الدكتور<br>Professor</th>
+                            <th>نوع الاستفسار<br>Inquiry Type</th>
+                            <th>الحالة<br>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="historyBody">
+                        <tr>
+                            <td colspan="4">لا توجد استفسارات حتى الآن</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Important Information -->
+    <section class="pf-panel pf-information">
+
+        <div class="pf-panel-title">
+            <div>
+                <h2>معلومات مهمة</h2>
+                <span>Important Information</span>
+            </div>
+            <i class="fas fa-bullhorn"></i>
+        </div>
+
+        <div class="pf-info-card">
+            <i class="fas fa-headset"></i>
+            <h3>طرق التواصل مع الدكاترة</h3>
+            <span>Contact Methods</span>
+            <p>من خلال النظام أو البريد الجامعي</p>
+            <small>Via the system or university email</small>
+        </div>
+
+        <div class="pf-info-card">
+            <i class="fas fa-clock"></i>
+            <h3>مواعيد الرد</h3>
+            <span>Response Time</span>
+            <p>عادة خلال 24 - 48 ساعة</p>
+            <small>Usually within 24 - 48 hours</small>
+        </div>
+
+        <div class="pf-info-card">
+            <i class="fas fa-question-circle"></i>
+            <h3>للمزيد من المساعدة</h3>
+            <span>For More Help</span>
+            <p>تواصل مع الدعم الفني</p>
+            <small>Contact Technical Support</small>
+        </div>
+
+    </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="pf-footer">
+    <div class="pf-social">
+        <i class="fab fa-facebook"></i>
+        <i class="fab fa-youtube"></i>
+        <i class="fab fa-linkedin"></i>
+    </div>
+
+    <div>
+        <h3>جامعة العريش - كلية حاسبات ومعلومات</h3>
+        <p>Arish University - Faculty of Computers and Information</p>
+    </div>
+
+    <div class="pf-copyright">
+        جميع الحقوق محفوظة © جامعة العريش
+        <br>
+        All Rights Reserved © Arish University
+    </div>
+</footer>
+
+<script src="professor-follow-up.js"></script>
+
+</body>
+</html>

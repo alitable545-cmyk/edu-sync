@@ -1,0 +1,158 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    direction: rtl;
+    background: #f4f7ff;
+    color: #102650;
+    padding: 20px;
+}
+
+.header {
+    background: linear-gradient(120deg, #174987, #091b49);
+    color: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.header h2 {
+    font-size: 28px;
+}
+
+.header p {
+    margin-top: 8px;
+}
+
+.cap {
+    font-size: 35px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.title-bar {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.title-bar h2 {
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.title-bar span {
+    color: #4169a8;
+}
+
+.search-box {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px #d5e1f5;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.search-box label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.search-box input {
+    width: 70%;
+    padding: 15px;
+    border: 1px solid #cbdaf5;
+    border-radius: 30px;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+button {
+    background: linear-gradient(120deg, #24569c, #091b49);
+    color: white;
+    border: none;
+    padding: 14px 45px;
+    border-radius: 30px;
+    font-size: 17px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.student-info,
+.results,
+.no-results {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 15px #d5e1f5;
+}
+
+.subject-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.subject-table th,
+.subject-table td {
+    padding: 14px;
+    border: 1px solid #dce5f5;
+    text-align: center;
+}
+
+.subject-table th {
+    background: #173b78;
+    color: white;
+}
+
+.subject-table tr:nth-child(even) {
+    background: #eef3fc;
+}
+
+.success {
+    color: green;
+    font-weight: bold;
+}
+
+.fail {
+    color: red;
+    font-weight: bold;
+}
+
+footer {
+    background: #091b49;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 30px;
+    border-top: 5px solid #f3c94f;
+}
+
+@media(max-width: 600px) {
+    .search-box input {
+        width: 100%;
+    }
+
+    .subject-table th,
+    .subject-table td {
+        padding: 8px;
+        font-size: 13px;
+    }
+}

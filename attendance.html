@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الحضور والغياب | جامعة العريش</title>
+
+    <!-- <link rel="stylesheet" href="attendance.css"> -->
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <script src="https://unpkg.com/html5-qrcode"></script>
+    <link rel="stylesheet" href="./attendance.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+    <div class="languages">
+        <button>English 🌐</button>
+        <button>العربية 🌐</button>
+    </div>
+
+    <nav>
+        <a href="index.html">Home <i class="fas fa-house"></i></a>
+        <a href="#">About the Faculty <i class="fas fa-chevron-down"></i></a>
+        <a href="#">Departments <i class="fas fa-chevron-down"></i></a>
+        <a href="website-services.html">Services <i class="fas fa-chevron-down"></i></a>
+        <a href="#">Contact Us <i class="fas fa-envelope"></i></a>
+    </nav>
+
+    <div class="university">
+        <div>
+            <h3>كلية حاسبات ومعلومات</h3>
+            <p>Faculty of Computers and Information</p>
+        </div>
+        <div class="university-name">
+            <h3>جامعة العريش</h3>
+            <p>Arish University</p>
+        </div>
+        <i class="fas fa-graduation-cap logo"></i>
+    </div>
+</header>
+
+<!-- Banner -->
+<section class="attendance-banner">
+    <div class="banner-building">
+        <i class="fas fa-building"></i>
+        <h3>كلية حاسبات ومعلومات</h3>
+    </div>
+
+    <div class="banner-title">
+        <h1>الحضور والغياب</h1>
+        <h2>Attendance & Absence</h2>
+        <div class="yellow-line"></div>
+        <h3>بسهولة .. عبر رمز QR</h3>
+        <p>Easily, via QR Code</p>
+    </div>
+    <div class="banner-qr">
+        <i class="fas fa-qrcode"></i>
+        <i class="fas fa-mobile-screen-button"></i>
+    </div>
+</section>
+
+<!-- Main Content -->
+<main class="attendance-content">
+
+    <!-- Instructions -->
+    <section class="panel instructions">
+
+        <div class="panel-heading">
+            <div>
+                <h2>تعليمات الاستخدام</h2>
+                <p>Instructions</p>
+            </div>
+            <i class="far fa-lightbulb"></i>
+        </div>
+
+        <div class="steps">
+
+            <div class="step">
+                <span class="number">1</span>
+                <div class="step-text">
+                    <strong>أدخل بيانات المادة (اسم المادة واسم الدكتور والفرقة).</strong>
+                    <p>Enter the course details (course name, instructor and class).</p>
+                </div>
+                <i class="fas fa-book-open step-icon"></i>
+            </div>
+
+            <div class="step">
+                <span class="number">2</span>
+                <div class="step-text">
+                    <strong>امسح رمز QR الذي يظهر لك من الدكتور لتسجيل الحضور.</strong>
+                    <p>Scan the QR code provided by your professor.</p>
+                </div>
+                <i class="fas fa-qrcode step-icon"></i>
+            </div>
+
+            <div class="step">
+                <span class="number">3</span>
+                <div class="step-text">
+                    <strong>سيتم تسجيل حضورك تلقائياً.</strong>
+                    <p>Your attendance will be recorded automatically.</p>
+                </div>
+                <i class="fas fa-check-circle step-icon"></i>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- QR Scanner -->
+    <section class="panel scanner">
+        <div class="panel-heading">
+            <div>
+                <h2>امسح رمز QR للحضور</h2>
+                <p>Scan QR to Mark Attendance</p>
+            </div>
+     <i class="fas fa-qrcode"></i>
+</div>
+
+<!-- QR Code Image -->
+<div class="qr-image">
+    <div id="attendanceQr"></div>
+</div>ٍ
+<!-- Ready to Scan Button -->
+<button class="scan-button" id="scanButton" type="button">
+    <span class="scan-status">
+        <span class="green-dot"></span>
+        <span>جاهز لمسح الرمز</span>
+    </span>
+    <span class="scan-button-text">Ready to Scan</span>
+</button>
+
+<p id="scanResult" class="scan-result">
+    اضغط على زر المسح لبدء تشغيل الكاميرا
+</p>
+
+</section>
+
+<!-- Course Information -->
+<section class="panel course-info">
+
+    <div class="panel-heading">
+        <div>
+            <h2>معلومات المادة</h2>
+            <p>Course Information</p>
+        </div>
+        <i class="fas fa-graduation-cap"></i>
+    </div>
+
+        <div class="course-fields">
+
+            <label>
+                <span>اسم المادة :</span>
+                <i class="fas fa-book-open"></i>
+                <input type="text" id="courseName">
+            </label>
+
+            <label>
+                <span>اسم الدكتور :</span>
+                <i class="fas fa-user"></i>
+                <input type="text" id="doctorName">
+            </label>
+
+            <label>
+                <span>الفرقة :</span>
+                <i class="fas fa-users"></i>
+                <input type="text" id="className">
+            </label>
+
+            <label>
+                <span>العام الدراسي :</span>
+                <i class="fas fa-calendar-alt"></i>
+                <input type="text" id="academicYear">
+            </label>
+
+        </div>
+
+        <div class="info-note">
+            <i class="fas fa-info-circle"></i>
+            <div>
+                <strong>يرجى التأكد من صحة البيانات قبل مسح الرمز</strong>
+                <p>Please make sure the information is correct before scanning the QR code.</p>
+            </div>
+        </div>
+
+    </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+
+    <div class="social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+
+    <div class="footer-title">
+        <h3>جامعة العريش - كلية حاسبات ومعلومات</h3>
+        <p>Arish University - Faculty of Computers and Information</p>
+    </div>
+
+    <div class="copyright">
+        <p>جميع الحقوق محفوظة © جامعة العريش</p>
+        <p>All Rights Reserved © Arish University</p>
+    </div>
+
+</footer>
+
+<script>
+    let scanner;
+    let scanning = false;
+
+    document.getElementById("scanButton").addEventListener("click", async function () {
+
+        const result = document.getElementById("scanResult");
+
+        if (scanning) {
+            await scanner.stop();
+            scanning = false;
+            this.innerHTML = '<span class="green-dot"></span> جاهز لمسح الرمز<br>Ready to Scan';
+            result.textContent = "تم إيقاف الكاميرا";
+            return;
+        }
+
+        if (!document.getElementById("courseName").value.trim() ||
+            !document.getElementById("doctorName").value.trim() ||
+            !document.getElementById("className").value.trim() ||
+            !document.getElementById("academicYear").value.trim()) {
+            result.textContent = "يرجى إدخال جميع بيانات المادة أولاً";
+            return;
+        }
+
+        scanner = new Html5Qrcode("reader");
+
+        try {
+            await scanner.start(
+                { facingMode: "environment" },
+                { fps: 10, qrbox: { width: 220, height: 220 } },
+
+                async function(decodedText) {
+                    result.textContent = "تم قراءة الرمز بنجاح: " + decodedText;
+
+                    await scanner.stop();
+                    scanning = false;
+
+                    document.getElementById("scanButton").innerHTML =
+                        '<span class="green-dot"></span> تم المسح بنجاح<br>Scanned Successfully';
+                }
+            );
+
+            scanning = true;
+            this.innerHTML = "إيقاف الكاميرا<br>Stop Camera";
+            result.textContent = "وجه الكاميرا نحو رمز QR";
+
+        } catch (error) {
+            result.textContent = "تعذر تشغيل الكاميرا. تأكد من السماح باستخدامها.";
+        }
+    });
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+const attendanceUrl = "https://example.com/attendance";
+
+const qrContainer = document.getElementById("attendanceQr");
+
+if (qrContainer) {
+    qrContainer.innerHTML = "";
+
+    new QRCode(qrContainer, {
+        text: attendanceUrl,
+        width: 220,
+        height: 220,
+        colorDark: "#092866",
+        colorLight: "#ffffff",
+        correctLevel: QRCode.CorrectLevel.H
+    });
+} else {
+    console.error("QR container not found!");
+}
+</script>
+</body>
+</html>
